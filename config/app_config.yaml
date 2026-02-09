@@ -1,0 +1,7 @@
+source:
+  name: investment_transactions_api
+  batch_frequency_minutes: 10
+
+ingestion:
+  timeout_seconds: 300
+  max_retries: 3
